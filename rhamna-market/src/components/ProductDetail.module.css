@@ -1,0 +1,51 @@
+.detail,
+.empty {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  position: sticky;
+  top: 20px;
+}
+
+.empty {
+  color: #666;
+}
+
+.category {
+  color: #547b61;
+  font-weight: bold;
+}
+
+.price {
+  font-size: 25px;
+  font-weight: bold;
+  color: #245c43;
+}
+
+.favoriteButton,
+.closeButton {
+  width: 100%;
+  padding: 11px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.favoriteButton {
+  background: #245c43;
+  color: white;
+}
+
+.closeButton {
+  background: #e5eae6;
+  color: #26332b;
+}
+
+@media (max-width: 800px) {
+  .detail,
+  .empty {
+    position: static;
+  }
+}
